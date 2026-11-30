@@ -3,6 +3,8 @@ Para la energía, nos encargamos de que fuera lo suficiente para poder dar vida 
 Para hacer esto y mostrar el prototipo que armamos, decidimos alimentarlo con una Power Bank
 que alimenta a la capacidad correcta la XIAO y a todos sus componentes extras. Pero nos la entregaron descargada, y como ya necesitábamos de esa fuente de poder para mostrar el funcionamiento del proyecto, decidí irme por la vieja confiable. 
 
+---
+
 ### Nothig GOOD
 
 Para alimentarlo de forma práctica, lo conecté directo a mi **Nothing Phone** por USB (en modo OTG). Como los componentes consumen muy poca corriente (menos de 500 mA), el teléfono aguantó perfecto sin calentarse ni cortar la energía.
