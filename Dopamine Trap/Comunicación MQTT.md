@@ -128,4 +128,5 @@ void loop() {
 Con este código deberíamos enterarnos de que se comunican, mas que nada ver si también la XIAO sensores responde a la red. 
 Al presionar **BOTON** debería de mandarse la instrucción a la laptop de Abrir y por lo tanto ir a la XIAO sensores y Abrir el cofre con el servo, Aplicando MQTT.   
 
+Al final, presentamos muchos problemas los cuales no pudimos solucionar a tiempo, así que decidimos buscar otra solución, la cual no fuera tan complicada 
 
